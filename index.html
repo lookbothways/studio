@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDIO | Index</title>
+    
+    <!-- Load Roboto Font (Thin weight) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #fff;
+            color: #000;
+            font-family: 'Roboto', sans-serif;
+            font-weight: 100;
+            line-height: 1.2;
+            padding: 4vw;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Large Header */
+        header {
+            margin-bottom: 10vh;
+        }
+
+        h1 {
+            font-size: clamp(1rem, 5vw, 3rem);
+            font-weight: 100;
+            letter-spacing: -0.05em;
+            text-transform: uppercase;
+            margin-left: -0.07em;
+        }
+
+        /* Project Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px 40px;
+            max-width: 1200px;
+        }
+
+        /* Project Item */
+        .project-link {
+            text-decoration: none;
+            color: #000;
+            display: flex;
+            flex-direction: column;
+            border-top: 1px solid #000;
+            padding-top: 15px;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-link:hover {
+            opacity: 0.5;
+        }
+
+        /* Small Text (Number and Description) */
+        .project-number, .project-desc {
+            font-size: 0.85rem;
+            letter-spacing: 0.05em;
+            opacity: 0.8;
+        }
+
+        .project-number {
+            margin-bottom: 10px;
+        }
+
+        /* Main Title */
+        .project-title {
+            font-size: 1.8rem;
+            text-transform: lowercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .project-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LOOKBOTHWAYS.STUDIO</h1>
+    </header>
+
+    <main class="project-grid">
+        
+        <!-- 01: 808 Clock -->
+        <a href="https://lookbothways.github.io/808clock" class="project-link" target="_blank">
+            <span class="project-number">01</span>
+            <span class="project-title">08:08</span>
+            <span class="project-desc">Count down to get up</span>
+        </a>
+
+        <!-- 01: 808 Clock -->
+        <a href="https://lookbothways.github.io/2319" class="project-link" target="_blank">
+            <span class="project-number">01</span>
+            <span class="project-title">23:19</span>
+            <span class="project-desc">Count down to get... down?</span>
+        </a>
+
+        <!-- 02: Cypher -->
+        <a href="https://lookbothways.github.io/cypher" class="project-link" target="_blank">
+            <span class="project-number">02</span>
+            <span class="project-title">ffapicl</span>
+            <span class="project-desc">Text encryption and decryption</span>
+        </a>
+
+        <!-- 03: Parabolicats -->
+        <a href="https://lookbothways.github.io/parabolicats" class="project-link" target="_blank">
+            <span class="project-number">03</span>
+            <span class="project-title">Parabolicats</span>
+            <span class="project-desc">Heliostat cascade designer</span>
+        </a>
+
+        <!-- 04: NoAI -->
+        <a href="https://lookbothways.github.io/noai" class="project-link" target="_blank">
+            <span class="project-number">04</span>
+            <span class="project-title">NoAI</span>
+            <span class="project-desc">Google search without AI summaries</span>
+        </a>
+
+        <!-- 05: Mouse Finder -->
+        <a href="https://lookbothways.github.io/mousefinder" class="project-link" target="_blank">
+            <span class="project-number">05</span>
+            <span class="project-title">Mouse Finder</span>
+            <span class="project-desc">Find your mouse pointer</span>
+        </a>
+
+        <!-- 06: Physio Helper -->
+        <a href="https://lookbothways.github.io/kneeFlexion" class="project-link" target="_blank">
+            <span class="project-number">06</span>
+            <span class="project-title">Knee Flexion visualiser</span>
+            <span class="project-desc">Computer vision tool for tracking orthopedic rehabilitation.</span>
+        </a>
+
+        <!-- 07: Noise -->
+        <a href="https://lookbothways.github.io/noise" class="project-link" target="_blank">
+            <span class="project-number">07</span>
+            <span class="project-title">White noise generator</span>
+            <span class="project-desc">White noise without the tracking cookies</span>
+        </a>
+
+        <!-- 08: Generage -->
+        <a href="https://lookbothways.github.io/generage" class="project-link" target="_blank">
+            <span class="project-number">08</span>
+            <span class="project-title">Generage</span>
+            <span class="project-desc">What it's like to use AI image generation in 2026</span>
+        </a>
+
+        <!-- 09: Maya blender orbiter -->
+        <a href="https://lookbothways.github.io/alt_maya_blender_ducktape" class="project-link" target="_blank">
+            <span class="project-number">09</span>
+            <span class="project-title">alt maya blender ducktap</span>
+            <span class="project-desc">Finally we can orbit Blender like almost all the other 3D applications</span>
+        </a>
+
+        <!-- 10: spurious correleations -->
+        <a href="https://lookbothways.github.io/spuriousCorrelationGenerator" class="project-link" target="_blank">
+            <span class="project-number">10</span>
+            <span class="project-title">Spurious Correlation Generator</span>
+            <span class="project-desc">Did you know...</span>
+        </a>
+
+    </main>
+
+    
+
+</body>
+</html>
